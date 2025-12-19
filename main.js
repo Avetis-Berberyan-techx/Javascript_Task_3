@@ -10,6 +10,7 @@ const resetBtn = document.getElementsByClassName('counter__button--reset')[0];
 const submitButton = document.getElementById('submit');
 const welcomeMessage = document.getElementById('welcome_message');
 const error = document.getElementById('error');
+const text = document.getElementById('text');
 // Logic
 
 currentValue.textContent = getCounter();
@@ -25,9 +26,7 @@ resetBtn.addEventListener('click', () => {
 });
 
 submitButton.addEventListener('click', () => {
-  console.log(1111111111111111111);
-  let count = getCounter();
-  if (count > 2) {
+  if (text.value.length > 2) {
     welcomeMessage.innerHTML = 'Welcome';
     error.innerHTML = '';
     error.style = '';
